@@ -1,0 +1,90 @@
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f4f6f9;
+}
+
+.sidebar{
+  width:220px;
+  height:100vh;
+  background:#111827;
+  color:white;
+  position:fixed;
+  padding:20px;
+}
+
+.sidebar a{
+  display:block;
+  color:#cbd5e1;
+  text-decoration:none;
+  margin:15px 0;
+}
+
+.sidebar a:hover{
+  color:white;
+}
+
+.main{
+  margin-left:240px;
+  padding:30px;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  width:150px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.upload-box{
+  background:white;
+  padding:40px;
+  border-radius:10px;
+  text-align:center;
+  width:400px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+table{
+  width:60%;
+  background:white;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:12px;
+  border-bottom:1px solid #ddd;
+}
+
+.done{color:green;}
+.processing{color:orange;}
+
+.success{
+  background:#dcfce7;
+  padding:15px;
+  margin:10px 0;
+  border-radius:6px;
+}
+
+.error{
+  background:#fee2e2;
+  padding:15px;
+  margin:10px 0;
+  border-radius:6px;
+}

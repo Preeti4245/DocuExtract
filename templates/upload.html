@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+  <h1>Upload Document</h1>
+
+  <div class="upload-box">
+    <input type="file" id="fileInput">
+    <button onclick="uploadFile()">Upload</button>
+    <p id="msg"></p>
+  </div>
+
+</div>
+
+<script>
+function uploadFile(){
+  document.getElementById("msg").innerText="Uploading & Processing...";
+}
+</script>
+
+</body>
+</html>

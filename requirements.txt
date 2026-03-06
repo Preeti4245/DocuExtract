@@ -1,0 +1,8 @@
+streamlit==1.28.1
+requests==2.31.0
+pandas==2.0.3
+flask==3.0.0
+flask-cors==4.0.0
+boto3==1.26.137
+pyjwt==2.8.0
+werkzeug==3.0.0
